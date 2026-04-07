@@ -1,0 +1,11 @@
+spring:
+  r2dbc:
+    url: r2dbc:tc:postgresql:///bmxrace?TC_IMAGE_TAG=16-alpine
+    username: test
+    password: test
+  datasource:
+    url: jdbc:tc:postgresql:16-alpine:///bmxrace
+    username: test
+    password: test
+  flyway:
+    enabled: true

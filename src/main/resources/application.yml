@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: bmx-race-results
+
+  # ── R2DBC (reactive) ──────────────────────────────────────────────────────
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/bmxrace?preferSimpleQueryExecution=true
+    username: postgres
+    password: postgres
+
+  # ── JDBC (Flyway only) ────────────────────────────────────────────────────
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bmxrace
+    username: postgres
+    password: postgres
+
+  # ── Flyway ────────────────────────────────────────────────────────────────
+  flyway:
+    enabled: true
+    url: jdbc:postgresql://localhost:5432/bmxrace
+    user: postgres
+    password: postgres
+
+logging:
+  level:
+    com.daemonsoft.bmxrace: DEBUG
+    org.springframework.data.r2dbc: DEBUG
+    org.flywaydb: DEBUG
